@@ -1,0 +1,2596 @@
+{
+  "recipes": [
+    {
+      "id": "rec_01",
+      "title": "Arroz branco, feijão preto e bife acebolado",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 2,
+      "prep_time_min": 30,
+      "effort_level": 2,
+      "is_batch_friendly": 1,
+      "tags": [
+        "clássico",
+        "dia_a_dia",
+        "alta_proteina"
+      ],
+      "split_adaptation_md": "Para quem prefere menos gordura, grelhar o bife apenas com fio mínimo de azeite e servir a cebola separada.",
+      "instructions_md": "1. Refogue alho e cebola no óleo e cozinhe o arroz branco com água e sal.\n2. Aqueça o feijão preto temperado com alho.\n3. Tempere os bifes de patinho com sal e alho, grelhe em frigideira bem quente e finalize com rodelas de cebola.",
+      "ingredients": [
+        {
+          "food_id": "taco_004",
+          "qty_grams_or_ml": 160,
+          "display_qty": 0.8,
+          "display_unit": "xicara",
+          "role": "essential",
+          "subs": [
+            "taco_002"
+          ]
+        },
+        {
+          "food_id": "taco_567",
+          "qty_grams_or_ml": 240,
+          "display_qty": 1.5,
+          "display_unit": "xicara",
+          "role": "essential",
+          "subs": [
+            "taco_561",
+            "taco_577"
+          ]
+        },
+        {
+          "food_id": "taco_376",
+          "qty_grams_or_ml": 280,
+          "display_qty": 280,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_407",
+            "taco_327"
+          ]
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 110,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_082",
+          "qty_grams_or_ml": 10,
+          "display_qty": 2,
+          "display_unit": "dente",
+          "role": "seasoning",
+          "subs": []
+        },
+        {
+          "food_id": "taco_272",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": [
+            "taco_260"
+          ]
+        },
+        {
+          "food_id": "taco_517",
+          "qty_grams_or_ml": 4,
+          "display_qty": 1,
+          "display_unit": "colher_cha",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_02",
+      "title": "Feijão preto temperado na panela (Batch)",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 6,
+      "prep_time_min": 45,
+      "effort_level": 2,
+      "is_batch_friendly": 1,
+      "tags": [
+        "batch",
+        "congelavel",
+        "economico"
+      ],
+      "split_adaptation_md": "Cozinhe sem carnes salgadas para manter leve; quem quiser pode adicionar tempero verde na hora de servir.",
+      "instructions_md": "1. Deixe o feijão de molho por algumas horas e escorra.\n2. Cozinhe na pressão por 25 min com água.\n3. Faça o refogado de alho, cebola e óleo, amasse alguns grãos para engrossar o caldo e apure por 10 min.",
+      "ingredients": [
+        {
+          "food_id": "taco_568",
+          "qty_grams_or_ml": 500,
+          "display_qty": 500,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_562"
+          ]
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 110,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_082",
+          "qty_grams_or_ml": 20,
+          "display_qty": 4,
+          "display_unit": "dente",
+          "role": "seasoning",
+          "subs": []
+        },
+        {
+          "food_id": "taco_272",
+          "qty_grams_or_ml": 20,
+          "display_qty": 1.5,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": [
+            "taco_260"
+          ]
+        },
+        {
+          "food_id": "taco_517",
+          "qty_grams_or_ml": 8,
+          "display_qty": 1.5,
+          "display_unit": "colher_cha",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_03",
+      "title": "Guisado refogado com batata e cenoura",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 4,
+      "prep_time_min": 30,
+      "effort_level": 1,
+      "is_batch_friendly": 1,
+      "tags": [
+        "uma_panela",
+        "gaucho",
+        "economico",
+        "congelavel"
+      ],
+      "split_adaptation_md": "Separe uma porção antes de adicionar pimenta-do-reino se houver crianças.",
+      "instructions_md": "1. Refogue cebola e alho no azeite, doure bem o guisado (carne moída).\n2. Junte o tomate picado, cenoura e batata em cubos.\n3. Cubra parcialmente com água, tempere com sal e cozinhe até os legumes ficarem macios. Finalize com tempero verde.",
+      "ingredients": [
+        {
+          "food_id": "taco_327",
+          "qty_grams_or_ml": 450,
+          "display_qty": 450,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_376"
+          ]
+        },
+        {
+          "food_id": "taco_092",
+          "qty_grams_or_ml": 280,
+          "display_qty": 2,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": [
+            "taco_130",
+            "taco_089"
+          ]
+        },
+        {
+          "food_id": "taco_110",
+          "qty_grams_or_ml": 150,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": [
+            "taco_071",
+            "taco_113"
+          ]
+        },
+        {
+          "food_id": "taco_157",
+          "qty_grams_or_ml": 200,
+          "display_qty": 2,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": [
+            "taco_158"
+          ]
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 110,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_082",
+          "qty_grams_or_ml": 10,
+          "display_qty": 2,
+          "display_unit": "dente",
+          "role": "seasoning",
+          "subs": []
+        },
+        {
+          "food_id": "taco_108",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "optional_topping",
+          "subs": [
+            "taco_153"
+          ]
+        },
+        {
+          "food_id": "taco_260",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": [
+            "taco_272"
+          ]
+        },
+        {
+          "food_id": "taco_517",
+          "qty_grams_or_ml": 5,
+          "display_qty": 1,
+          "display_unit": "colher_cha",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_04",
+      "title": "Polenta cremosa com molho de guisado",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 4,
+      "prep_time_min": 30,
+      "effort_level": 2,
+      "is_batch_friendly": 1,
+      "tags": [
+        "gaucho",
+        "inverno",
+        "sem_gluten"
+      ],
+      "split_adaptation_md": "Deixe o queijo ralado/picado à parte para quem evita lactose.",
+      "instructions_md": "1. Dissolva o fubá em água fria e leve ao fogo mexendo sempre até engrossar e cozinhar por 15 min com sal e manteiga.\n2. Prepare o molho refogando o guisado com cebola, alho e extrato/molho de tomate.\n3. Sirva a polenta quente com o molho por cima.",
+      "ingredients": [
+        {
+          "food_id": "taco_043",
+          "qty_grams_or_ml": 250,
+          "display_qty": 1.5,
+          "display_unit": "xicara",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_327",
+          "qty_grams_or_ml": 400,
+          "display_qty": 400,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_407"
+          ]
+        },
+        {
+          "food_id": "taco_159",
+          "qty_grams_or_ml": 340,
+          "display_qty": 1,
+          "display_unit": "lata",
+          "role": "essential",
+          "subs": [
+            "taco_157",
+            "taco_158"
+          ]
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 110,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_461",
+          "qty_grams_or_ml": 80,
+          "display_qty": 80,
+          "display_unit": "g",
+          "role": "optional_topping",
+          "subs": []
+        },
+        {
+          "food_id": "taco_261",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "flexible",
+          "subs": [
+            "taco_260"
+          ]
+        },
+        {
+          "food_id": "taco_517",
+          "qty_grams_or_ml": 5,
+          "display_qty": 1,
+          "display_unit": "colher_cha",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_05",
+      "title": "Arroz carreteiro de aproveitamento",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 4,
+      "prep_time_min": 25,
+      "effort_level": 1,
+      "is_batch_friendly": 1,
+      "tags": [
+        "gaucho",
+        "uma_panela",
+        "aproveitamento"
+      ],
+      "split_adaptation_md": "Pode usar carne cozida, bife picado ou frango que sobrou na geladeira.",
+      "instructions_md": "1. Pique a carne em cubinhos e doure com cebola, alho, pimentão e tomate.\n2. Junte o arroz cru, refogue bem e cubra com água quente e sal.\n3. Cozinhe até secar e finalize com cebolinha.",
+      "ingredients": [
+        {
+          "food_id": "taco_004",
+          "qty_grams_or_ml": 300,
+          "display_qty": 1.5,
+          "display_unit": "xicara",
+          "role": "essential",
+          "subs": [
+            "taco_002"
+          ]
+        },
+        {
+          "food_id": "taco_376",
+          "qty_grams_or_ml": 350,
+          "display_qty": 350,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_327",
+            "taco_407"
+          ]
+        },
+        {
+          "food_id": "taco_157",
+          "qty_grams_or_ml": 150,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_144",
+          "qty_grams_or_ml": 80,
+          "display_qty": 0.5,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 110,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_108",
+          "qty_grams_or_ml": 20,
+          "display_qty": 2,
+          "display_unit": "colher_sopa",
+          "role": "optional_topping",
+          "subs": [
+            "taco_153"
+          ]
+        },
+        {
+          "food_id": "taco_272",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": [
+            "taco_260"
+          ]
+        },
+        {
+          "food_id": "taco_517",
+          "qty_grams_or_ml": 5,
+          "display_qty": 1,
+          "display_unit": "colher_cha",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_06",
+      "title": "Lentilha caseira com legumes",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 4,
+      "prep_time_min": 30,
+      "effort_level": 1,
+      "is_batch_friendly": 1,
+      "tags": [
+        "vegetariano",
+        "sem_gluten",
+        "congelavel",
+        "economico"
+      ],
+      "split_adaptation_md": "Base 100% vegetal; quem quiser pode acompanhar com ovo cozido ou frango grelhado.",
+      "instructions_md": "1. Refogue cebola, alho e cenoura em cubos no azeite.\n2. Adicione a lentilha lavada, batata ou abóbora em cubos e água suficiente.\n3. Cozinhe por 20 min até a lentilha ficar macia e o caldo encorpado.",
+      "ingredients": [
+        {
+          "food_id": "taco_578",
+          "qty_grams_or_ml": 250,
+          "display_qty": 1.2,
+          "display_unit": "xicara",
+          "role": "essential",
+          "subs": [
+            "taco_568",
+            "taco_562"
+          ]
+        },
+        {
+          "food_id": "taco_110",
+          "qty_grams_or_ml": 120,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": [
+            "taco_065"
+          ]
+        },
+        {
+          "food_id": "taco_092",
+          "qty_grams_or_ml": 150,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": [
+            "taco_130"
+          ]
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 110,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_082",
+          "qty_grams_or_ml": 10,
+          "display_qty": 2,
+          "display_unit": "dente",
+          "role": "seasoning",
+          "subs": []
+        },
+        {
+          "food_id": "taco_260",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": [
+            "taco_272"
+          ]
+        },
+        {
+          "food_id": "taco_517",
+          "qty_grams_or_ml": 5,
+          "display_qty": 1,
+          "display_unit": "colher_cha",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_07",
+      "title": "Frango grelhado com purê de batata e couve refogada",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 2,
+      "prep_time_min": 25,
+      "effort_level": 2,
+      "is_batch_friendly": 0,
+      "tags": [
+        "equilibrado",
+        "alta_proteina",
+        "rapido"
+      ],
+      "split_adaptation_md": "No purê, use água do cozimento e azeite em vez de leite/manteiga caso haja intolerância à lactose.",
+      "instructions_md": "1. Cozinhe a batata descascada e amasse com um fio de azeite ou leite e sal.\n2. Tempere os filés de peito de frango e grelhe dos dois lados.\n3. Refogue a couve fatiada rapidamente com alho no azeite.",
+      "ingredients": [
+        {
+          "food_id": "taco_407",
+          "qty_grams_or_ml": 300,
+          "display_qty": 300,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_414",
+            "taco_376"
+          ]
+        },
+        {
+          "food_id": "taco_092",
+          "qty_grams_or_ml": 300,
+          "display_qty": 2,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": [
+            "taco_089",
+            "taco_130"
+          ]
+        },
+        {
+          "food_id": "taco_115",
+          "qty_grams_or_ml": 150,
+          "display_qty": 150,
+          "display_unit": "g",
+          "role": "flexible",
+          "subs": [
+            "taco_101",
+            "taco_119"
+          ]
+        },
+        {
+          "food_id": "taco_458",
+          "qty_grams_or_ml": 60,
+          "display_qty": 4,
+          "display_unit": "colher_sopa",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_082",
+          "qty_grams_or_ml": 10,
+          "display_qty": 2,
+          "display_unit": "dente",
+          "role": "seasoning",
+          "subs": []
+        },
+        {
+          "food_id": "taco_260",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": [
+            "taco_272"
+          ]
+        },
+        {
+          "food_id": "taco_517",
+          "qty_grams_or_ml": 4,
+          "display_qty": 1,
+          "display_unit": "colher_cha",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_08",
+      "title": "Omelete / Frittata limpa-geladeira",
+      "meal_types": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "base_portions": 2,
+      "prep_time_min": 15,
+      "effort_level": 1,
+      "is_batch_friendly": 0,
+      "tags": [
+        "rapido",
+        "limpa_geladeira",
+        "low_carb",
+        "vegetariano"
+      ],
+      "split_adaptation_md": "Queijo vai apenas na metade de quem consome laticínios.",
+      "instructions_md": "1. Refogue tomate, cebola e o legume disponível (abobrinha, espinafre ou brócolis) na frigideira.\n2. Bata os ovos com sal e orégano, despeje sobre os legumes.\n3. Tampe em fogo baixo até firmar e adicione queijo por cima se desejar.",
+      "ingredients": [
+        {
+          "food_id": "taco_489",
+          "qty_grams_or_ml": 200,
+          "display_qty": 4,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_157",
+          "qty_grams_or_ml": 120,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_071",
+          "qty_grams_or_ml": 120,
+          "display_qty": 120,
+          "display_unit": "g",
+          "role": "flexible",
+          "subs": [
+            "taco_101",
+            "taco_119",
+            "taco_115"
+          ]
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 60,
+          "display_qty": 0.5,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_461",
+          "qty_grams_or_ml": 60,
+          "display_qty": 60,
+          "display_unit": "g",
+          "role": "optional_topping",
+          "subs": []
+        },
+        {
+          "food_id": "taco_260",
+          "qty_grams_or_ml": 10,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": [
+            "taco_272"
+          ]
+        },
+        {
+          "food_id": "custom_oregano",
+          "qty_grams_or_ml": 2,
+          "display_qty": 1,
+          "display_unit": "colher_cha",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_09",
+      "title": "Sopa de legumes com frango desfiado",
+      "meal_types": [
+        "dinner",
+        "lunch"
+      ],
+      "base_portions": 4,
+      "prep_time_min": 35,
+      "effort_level": 1,
+      "is_batch_friendly": 1,
+      "tags": [
+        "inverno",
+        "uma_panela",
+        "congelavel",
+        "leve"
+      ],
+      "split_adaptation_md": "Sem glúten e sem lactose naturalmente.",
+      "instructions_md": "1. Refogue cebola, alho e cubos de peito de frango até dourar.\n2. Acrescente batata, cenoura, chuchu ou abóbora em cubos e cubra com água.\n3. Cozinhe até amaciar, desfie o frango na panela e finalize com salsinha/cebolinha.",
+      "ingredients": [
+        {
+          "food_id": "taco_407",
+          "qty_grams_or_ml": 350,
+          "display_qty": 350,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_414",
+            "taco_376"
+          ]
+        },
+        {
+          "food_id": "taco_092",
+          "qty_grams_or_ml": 250,
+          "display_qty": 2,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": [
+            "taco_130"
+          ]
+        },
+        {
+          "food_id": "taco_110",
+          "qty_grams_or_ml": 120,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": [
+            "taco_065"
+          ]
+        },
+        {
+          "food_id": "taco_113",
+          "qty_grams_or_ml": 150,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": [
+            "taco_071"
+          ]
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 110,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_108",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "optional_topping",
+          "subs": [
+            "taco_153"
+          ]
+        },
+        {
+          "food_id": "taco_260",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": [
+            "taco_272"
+          ]
+        },
+        {
+          "food_id": "taco_517",
+          "qty_grams_or_ml": 6,
+          "display_qty": 1,
+          "display_unit": "colher_cha",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_10",
+      "title": "Macarrão alho e óleo com brócolis",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 2,
+      "prep_time_min": 20,
+      "effort_level": 1,
+      "is_batch_friendly": 0,
+      "tags": [
+        "rapido",
+        "vegetariano",
+        "economico"
+      ],
+      "split_adaptation_md": "Adicione frango grelhado em tiras para quem quiser mais proteína.",
+      "instructions_md": "1. Cozinhe o macarrão em água fervente com sal.\n2. Nos últimos 3 minutos, coloque os floretes de brócolis na mesma panela.\n3. Escorra e misture na frigideira com alho dourado no azeite.",
+      "ingredients": [
+        {
+          "food_id": "taco_040",
+          "qty_grams_or_ml": 200,
+          "display_qty": 200,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_041"
+          ]
+        },
+        {
+          "food_id": "taco_101",
+          "qty_grams_or_ml": 200,
+          "display_qty": 200,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_117",
+            "taco_071"
+          ]
+        },
+        {
+          "food_id": "taco_082",
+          "qty_grams_or_ml": 15,
+          "display_qty": 3,
+          "display_unit": "dente",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_260",
+          "qty_grams_or_ml": 30,
+          "display_qty": 2,
+          "display_unit": "colher_sopa",
+          "role": "essential",
+          "subs": [
+            "taco_272"
+          ]
+        },
+        {
+          "food_id": "taco_517",
+          "qty_grams_or_ml": 4,
+          "display_qty": 1,
+          "display_unit": "colher_cha",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_11",
+      "title": "Sobrecoxa assada com batata-doce e cebola",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 4,
+      "prep_time_min": 45,
+      "effort_level": 1,
+      "is_batch_friendly": 1,
+      "tags": [
+        "forno",
+        "pratico",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "split_adaptation_md": "Basta colocar tudo na assadeira; ótimo para render marmitas.",
+      "instructions_md": "1. Tempere as sobrecoxas com alho, sal, limão e orégano.\n2. Disponha em assadeira com batata-doce em rodelas grossas e cebola em pétalas.\n3. Asse a 200°C por ~40 min até dourar bem.",
+      "ingredients": [
+        {
+          "food_id": "taco_414",
+          "qty_grams_or_ml": 600,
+          "display_qty": 600,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_412",
+            "taco_407"
+          ]
+        },
+        {
+          "food_id": "taco_089",
+          "qty_grams_or_ml": 400,
+          "display_qty": 400,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_092",
+            "taco_065"
+          ]
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 150,
+          "display_qty": 1.5,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_082",
+          "qty_grams_or_ml": 15,
+          "display_qty": 3,
+          "display_unit": "dente",
+          "role": "seasoning",
+          "subs": []
+        },
+        {
+          "food_id": "taco_220",
+          "qty_grams_or_ml": 30,
+          "display_qty": 2,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": [
+            "custom_vinagre"
+          ]
+        },
+        {
+          "food_id": "taco_260",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": [
+            "taco_272"
+          ]
+        },
+        {
+          "food_id": "taco_517",
+          "qty_grams_or_ml": 6,
+          "display_qty": 1,
+          "display_unit": "colher_cha",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_12",
+      "title": "Macarrão à bolonhesa caseiro",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 4,
+      "prep_time_min": 30,
+      "effort_level": 2,
+      "is_batch_friendly": 1,
+      "tags": [
+        "classico",
+        "familia",
+        "congelavel"
+      ],
+      "split_adaptation_md": "Rale cenoura no molho para aumentar fibras sem alterar o sabor para crianças.",
+      "instructions_md": "1. Refogue cebola, alho e guisado até soltar e dourar.\n2. Adicione tomate picado ou molho de tomate, cenoura ralada e cozinhe por 15 min.\n3. Sirva sobre o macarrão cozido.",
+      "ingredients": [
+        {
+          "food_id": "taco_040",
+          "qty_grams_or_ml": 350,
+          "display_qty": 350,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_041"
+          ]
+        },
+        {
+          "food_id": "taco_327",
+          "qty_grams_or_ml": 400,
+          "display_qty": 400,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_407"
+          ]
+        },
+        {
+          "food_id": "taco_159",
+          "qty_grams_or_ml": 340,
+          "display_qty": 1,
+          "display_unit": "lata",
+          "role": "essential",
+          "subs": [
+            "taco_157",
+            "taco_158"
+          ]
+        },
+        {
+          "food_id": "taco_110",
+          "qty_grams_or_ml": 100,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 110,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_260",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": [
+            "taco_272"
+          ]
+        },
+        {
+          "food_id": "taco_517",
+          "qty_grams_or_ml": 5,
+          "display_qty": 1,
+          "display_unit": "colher_cha",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_13",
+      "title": "Panqueca caseira de frango ou guisado",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 4,
+      "prep_time_min": 35,
+      "effort_level": 3,
+      "is_batch_friendly": 1,
+      "tags": [
+        "familia",
+        "congelavel"
+      ],
+      "split_adaptation_md": "Pode rechear metade com legumes refogados para vegetarianos.",
+      "instructions_md": "1. Bata leite, ovos, farinha de trigo e sal no liquidificador e faça os discos na frigideira.\n2. Recheie com guisado ou frango desfiado refogado com tomate.\n3. Enrole e cubra com molho de tomate.",
+      "ingredients": [
+        {
+          "food_id": "taco_035",
+          "qty_grams_or_ml": 150,
+          "display_qty": 1.2,
+          "display_unit": "xicara",
+          "role": "essential",
+          "subs": [
+            "taco_007"
+          ]
+        },
+        {
+          "food_id": "taco_458",
+          "qty_grams_or_ml": 300,
+          "display_qty": 1.5,
+          "display_unit": "xicara",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_489",
+          "qty_grams_or_ml": 100,
+          "display_qty": 2,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_327",
+          "qty_grams_or_ml": 350,
+          "display_qty": 350,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_407"
+          ]
+        },
+        {
+          "food_id": "taco_159",
+          "qty_grams_or_ml": 340,
+          "display_qty": 1,
+          "display_unit": "lata",
+          "role": "flexible",
+          "subs": [
+            "taco_157"
+          ]
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 110,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_14",
+      "title": "Filé de merluza assado com legumes",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 2,
+      "prep_time_min": 25,
+      "effort_level": 1,
+      "is_batch_friendly": 0,
+      "tags": [
+        "leve",
+        "rapido",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "split_adaptation_md": "Naturalmente leve e sem lactose.",
+      "instructions_md": "1. Tempere os filés de merluza com limão, alho, sal e azeite.\n2. Coloque em travessa com rodelas de tomate, cebola e abobrinha.\n3. Asse por 20 min a 200°C.",
+      "ingredients": [
+        {
+          "food_id": "taco_302",
+          "qty_grams_or_ml": 320,
+          "display_qty": 320,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_321"
+          ]
+        },
+        {
+          "food_id": "taco_157",
+          "qty_grams_or_ml": 150,
+          "display_qty": 1.5,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_071",
+          "qty_grams_or_ml": 150,
+          "display_qty": 150,
+          "display_unit": "g",
+          "role": "flexible",
+          "subs": [
+            "taco_092"
+          ]
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 100,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_220",
+          "qty_grams_or_ml": 20,
+          "display_qty": 1.5,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": []
+        },
+        {
+          "food_id": "taco_260",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_15",
+      "title": "Strogonoff caseiro de frango com arroz",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 4,
+      "prep_time_min": 25,
+      "effort_level": 2,
+      "is_batch_friendly": 1,
+      "tags": [
+        "familia",
+        "rapido"
+      ],
+      "split_adaptation_md": "Para quem tem intolerância à lactose, substitua o creme de leite por leite de coco ou creme vegetal.",
+      "instructions_md": "1. Doure os cubos de frango com cebola e alho.\n2. Junte extrato/molho de tomate, cozinhe 5 min e desligue o fogo antes de misturar o creme de leite.\n3. Sirva com arroz branco e salada.",
+      "ingredients": [
+        {
+          "food_id": "taco_407",
+          "qty_grams_or_ml": 500,
+          "display_qty": 500,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_376"
+          ]
+        },
+        {
+          "food_id": "taco_447",
+          "qty_grams_or_ml": 200,
+          "display_qty": 1,
+          "display_unit": "lata",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_158",
+          "qty_grams_or_ml": 60,
+          "display_qty": 4,
+          "display_unit": "colher_sopa",
+          "role": "essential",
+          "subs": [
+            "taco_159"
+          ]
+        },
+        {
+          "food_id": "taco_004",
+          "qty_grams_or_ml": 250,
+          "display_qty": 1.25,
+          "display_unit": "xicara",
+          "role": "essential",
+          "subs": [
+            "taco_002"
+          ]
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 110,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_517",
+          "qty_grams_or_ml": 5,
+          "display_qty": 1,
+          "display_unit": "colher_cha",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_16",
+      "title": "Escondidinho de aipim com guisado",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 4,
+      "prep_time_min": 40,
+      "effort_level": 2,
+      "is_batch_friendly": 1,
+      "tags": [
+        "gaucho",
+        "congelavel",
+        "sem_gluten"
+      ],
+      "split_adaptation_md": "Gratine com queijo apenas metade do refratário se alguém evitar lactose.",
+      "instructions_md": "1. Cozinhe o aipim até ficar bem macio e amasse com um pouco da água do cozimento e manteiga/azeite.\n2. Recheie uma travessa com guisado bem refogado, cubra com o purê de aipim e leve ao forno para gratinar.",
+      "ingredients": [
+        {
+          "food_id": "taco_130",
+          "qty_grams_or_ml": 600,
+          "display_qty": 600,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_092",
+            "taco_065"
+          ]
+        },
+        {
+          "food_id": "taco_327",
+          "qty_grams_or_ml": 450,
+          "display_qty": 450,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_407"
+          ]
+        },
+        {
+          "food_id": "taco_157",
+          "qty_grams_or_ml": 150,
+          "display_qty": 1.5,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": [
+            "taco_159"
+          ]
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 110,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_461",
+          "qty_grams_or_ml": 80,
+          "display_qty": 80,
+          "display_unit": "g",
+          "role": "optional_topping",
+          "subs": []
+        },
+        {
+          "food_id": "taco_261",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "flexible",
+          "subs": [
+            "taco_260"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rec_17",
+      "title": "Abóbora cabotiá assada com frango desfiado",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 2,
+      "prep_time_min": 35,
+      "effort_level": 2,
+      "is_batch_friendly": 1,
+      "tags": [
+        "saudavel",
+        "sem_gluten",
+        "sem_lactose",
+        "inverno"
+      ],
+      "split_adaptation_md": "Excelente opção de inverno com baixa caloria e alta saciedade.",
+      "instructions_md": "1. Asse cubos de abóbora cabotiá com azeite, sal e alecrim/orégano por 25 min.\n2. Sirva com frango desfiado refogado com cebola, tomate e cheiro verde.",
+      "ingredients": [
+        {
+          "food_id": "taco_065",
+          "qty_grams_or_ml": 400,
+          "display_qty": 400,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_089"
+          ]
+        },
+        {
+          "food_id": "taco_407",
+          "qty_grams_or_ml": 280,
+          "display_qty": 280,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_327"
+          ]
+        },
+        {
+          "food_id": "taco_157",
+          "qty_grams_or_ml": 120,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 80,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_260",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_18",
+      "title": "Arroz integral com ovo mexido, abobrinha e cenoura",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 2,
+      "prep_time_min": 20,
+      "effort_level": 1,
+      "is_batch_friendly": 0,
+      "tags": [
+        "rapido",
+        "vegetariano",
+        "economico"
+      ],
+      "split_adaptation_md": "Ideal para quando não há carne descongelada.",
+      "instructions_md": "1. Refogue cenoura ralada e abobrinha em cubos no azeite.\n2. Abra espaço na frigideira e mexa os ovos.\n3. Misture o arroz cozido e ajuste o sal.",
+      "ingredients": [
+        {
+          "food_id": "taco_001",
+          "qty_grams_or_ml": 280,
+          "display_qty": 2,
+          "display_unit": "xicara",
+          "role": "essential",
+          "subs": [
+            "taco_003"
+          ]
+        },
+        {
+          "food_id": "taco_489",
+          "qty_grams_or_ml": 200,
+          "display_qty": 4,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_071",
+          "qty_grams_or_ml": 150,
+          "display_qty": 150,
+          "display_unit": "g",
+          "role": "flexible",
+          "subs": [
+            "taco_101",
+            "taco_149"
+          ]
+        },
+        {
+          "food_id": "taco_110",
+          "qty_grams_or_ml": 100,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_260",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": [
+            "taco_272"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rec_19",
+      "title": "Refogado de repolho com carne moída e arroz",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 3,
+      "prep_time_min": 25,
+      "effort_level": 1,
+      "is_batch_friendly": 1,
+      "tags": [
+        "economico",
+        "uma_panela",
+        "low_carb_opcional"
+      ],
+      "split_adaptation_md": "Quem estiver reduzindo carboidratos pode comer só o refogado sem o arroz.",
+      "instructions_md": "1. Doure o guisado com cebola e alho.\n2. Junte o repolho fatiado fino e o tomate picado, refogue com a panela tampada por 8 min.\n3. Sirva com arroz branco.",
+      "ingredients": [
+        {
+          "food_id": "taco_327",
+          "qty_grams_or_ml": 350,
+          "display_qty": 350,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_407"
+          ]
+        },
+        {
+          "food_id": "taco_149",
+          "qty_grams_or_ml": 300,
+          "display_qty": 300,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_115"
+          ]
+        },
+        {
+          "food_id": "taco_157",
+          "qty_grams_or_ml": 120,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_004",
+          "qty_grams_or_ml": 150,
+          "display_qty": 0.75,
+          "display_unit": "xicara",
+          "role": "flexible",
+          "subs": [
+            "taco_002"
+          ]
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 100,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_272",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": [
+            "taco_260"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rec_20",
+      "title": "Salada completa de feijão/lentilha com sardinha e legumes",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 2,
+      "prep_time_min": 10,
+      "effort_level": 1,
+      "is_batch_friendly": 0,
+      "tags": [
+        "verao",
+        "sem_fogao",
+        "rapido",
+        "alta_proteina"
+      ],
+      "split_adaptation_md": "Ótima para dias quentes em Porto Alegre; substitua sardinha por ovo cozido se preferir.",
+      "instructions_md": "1. Misture feijão ou lentilha já cozidos e frios com tomate, cebola picada e cenoura ralada.\n2. Acrescente a sardinha drenada e tempere com azeite, limão e sal.",
+      "ingredients": [
+        {
+          "food_id": "taco_577",
+          "qty_grams_or_ml": 250,
+          "display_qty": 1.5,
+          "display_unit": "xicara",
+          "role": "essential",
+          "subs": [
+            "taco_561",
+            "taco_567"
+          ]
+        },
+        {
+          "food_id": "taco_319",
+          "qty_grams_or_ml": 125,
+          "display_qty": 1,
+          "display_unit": "lata",
+          "role": "essential",
+          "subs": [
+            "taco_488"
+          ]
+        },
+        {
+          "food_id": "taco_157",
+          "qty_grams_or_ml": 120,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_110",
+          "qty_grams_or_ml": 100,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 60,
+          "display_qty": 0.5,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_260",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": []
+        },
+        {
+          "food_id": "taco_220",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": [
+            "custom_vinagre"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rec_21",
+      "title": "Caldo verde gaúcho com couve e batata",
+      "meal_types": [
+        "dinner"
+      ],
+      "base_portions": 4,
+      "prep_time_min": 30,
+      "effort_level": 1,
+      "is_batch_friendly": 1,
+      "tags": [
+        "inverno",
+        "congelavel",
+        "vegetariano_opcional"
+      ],
+      "split_adaptation_md": "Para versão vegetariana, faça apenas com batata, couve e azeite; pode servir com frango desfiado ou ovo pochê.",
+      "instructions_md": "1. Cozinhe a batata com cebola e alho até desmanchar e bata no liquidificador.\n2. Volte para a panela, ajuste o sal e adicione a couve fatiada bem fininha.\n3. Cozinhe por 3 minutos para manter a couve verdinha.",
+      "ingredients": [
+        {
+          "food_id": "taco_092",
+          "qty_grams_or_ml": 600,
+          "display_qty": 4,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": [
+            "taco_130"
+          ]
+        },
+        {
+          "food_id": "taco_115",
+          "qty_grams_or_ml": 200,
+          "display_qty": 200,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_119"
+          ]
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 110,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_082",
+          "qty_grams_or_ml": 10,
+          "display_qty": 2,
+          "display_unit": "dente",
+          "role": "seasoning",
+          "subs": []
+        },
+        {
+          "food_id": "taco_260",
+          "qty_grams_or_ml": 20,
+          "display_qty": 1.5,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": []
+        },
+        {
+          "food_id": "taco_517",
+          "qty_grams_or_ml": 6,
+          "display_qty": 1,
+          "display_unit": "colher_cha",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_22",
+      "title": "Torta salgada de liquidificador (aproveitamento)",
+      "meal_types": [
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "base_portions": 6,
+      "prep_time_min": 45,
+      "effort_level": 2,
+      "is_batch_friendly": 1,
+      "tags": [
+        "lanche_reforcado",
+        "aproveitamento",
+        "congelavel"
+      ],
+      "split_adaptation_md": "Recheie com legumes + milho/ervilha ou frango desfiado.",
+      "instructions_md": "1. Bata ovos, leite, óleo, farinha de trigo e sal no liquidificador.\n2. Misture o recheio escolhido (frango ou legumes refogados) e asse a 180°C por 35 min.",
+      "ingredients": [
+        {
+          "food_id": "taco_489",
+          "qty_grams_or_ml": 150,
+          "display_qty": 3,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_458",
+          "qty_grams_or_ml": 350,
+          "display_qty": 1.75,
+          "display_unit": "xicara",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_035",
+          "qty_grams_or_ml": 240,
+          "display_qty": 2,
+          "display_unit": "xicara",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_272",
+          "qty_grams_or_ml": 80,
+          "display_qty": 5,
+          "display_unit": "colher_sopa",
+          "role": "essential",
+          "subs": [
+            "taco_260"
+          ]
+        },
+        {
+          "food_id": "taco_407",
+          "qty_grams_or_ml": 300,
+          "display_qty": 300,
+          "display_unit": "g",
+          "role": "flexible",
+          "subs": [
+            "taco_327",
+            "taco_101"
+          ]
+        },
+        {
+          "food_id": "taco_157",
+          "qty_grams_or_ml": 120,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_517",
+          "qty_grams_or_ml": 5,
+          "display_qty": 1,
+          "display_unit": "colher_cha",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_23",
+      "title": "Aipim cozido na manteiga com bife e salada de tomate",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 2,
+      "prep_time_min": 30,
+      "effort_level": 2,
+      "is_batch_friendly": 0,
+      "tags": [
+        "gaucho",
+        "sem_gluten"
+      ],
+      "split_adaptation_md": "Use azeite no lugar da manteiga se necessário.",
+      "instructions_md": "1. Cozinhe o aipim na pressão por 15 min com sal e passe na frigideira com manteiga.\n2. Grelhe os bifes de patinho e sirva com salada de tomate e cebola.",
+      "ingredients": [
+        {
+          "food_id": "taco_130",
+          "qty_grams_or_ml": 350,
+          "display_qty": 350,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_092"
+          ]
+        },
+        {
+          "food_id": "taco_376",
+          "qty_grams_or_ml": 280,
+          "display_qty": 280,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_407"
+          ]
+        },
+        {
+          "food_id": "taco_157",
+          "qty_grams_or_ml": 150,
+          "display_qty": 1.5,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 60,
+          "display_qty": 0.5,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_261",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "flexible",
+          "subs": [
+            "taco_260"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rec_24",
+      "title": "Salada colorida de beterraba, cenoura e ovo cozido",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 2,
+      "prep_time_min": 20,
+      "effort_level": 1,
+      "is_batch_friendly": 0,
+      "tags": [
+        "leve",
+        "vegetariano",
+        "sem_gluten",
+        "sem_lactose"
+      ],
+      "split_adaptation_md": "Pode acompanhar arroz e feijão ou servir como jantar leve.",
+      "instructions_md": "1. Cozinhe os ovos por 10 minutos e descasque.\n2. Rale a cenoura e a beterraba cruas (ou use cozidas) e misture com tomate.\n3. Tempere com azeite, limão e sal.",
+      "ingredients": [
+        {
+          "food_id": "taco_489",
+          "qty_grams_or_ml": 200,
+          "display_qty": 4,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_098",
+          "qty_grams_or_ml": 150,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_110",
+          "qty_grams_or_ml": 120,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_157",
+          "qty_grams_or_ml": 120,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_260",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_25",
+      "title": "Baião de dois prático (arroz + feijão + queijo)",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 4,
+      "prep_time_min": 25,
+      "effort_level": 1,
+      "is_batch_friendly": 1,
+      "tags": [
+        "uma_panela",
+        "brasileiro"
+      ],
+      "split_adaptation_md": "Deixe o queijo em cubos para adicionar apenas nos pratos de quem consome laticínios.",
+      "instructions_md": "1. Refogue cebola, alho e pimentão.\n2. Junte o arroz cru, refogue e cozinhe com o feijão cozido e um pouco do caldo.\n3. Finalize com cubos de queijo e cheiro verde.",
+      "ingredients": [
+        {
+          "food_id": "taco_004",
+          "qty_grams_or_ml": 250,
+          "display_qty": 1.25,
+          "display_unit": "xicara",
+          "role": "essential",
+          "subs": [
+            "taco_002"
+          ]
+        },
+        {
+          "food_id": "taco_561",
+          "qty_grams_or_ml": 300,
+          "display_qty": 1.5,
+          "display_unit": "xicara",
+          "role": "essential",
+          "subs": [
+            "taco_567"
+          ]
+        },
+        {
+          "food_id": "taco_461",
+          "qty_grams_or_ml": 120,
+          "display_qty": 120,
+          "display_unit": "g",
+          "role": "optional_topping",
+          "subs": []
+        },
+        {
+          "food_id": "taco_144",
+          "qty_grams_or_ml": 80,
+          "display_qty": 0.5,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 110,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_108",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "optional_topping",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_26",
+      "title": "Cacetinho na chapa com ovos mexidos e queijo",
+      "meal_types": [
+        "breakfast",
+        "snack"
+      ],
+      "base_portions": 2,
+      "prep_time_min": 10,
+      "effort_level": 1,
+      "is_batch_friendly": 0,
+      "tags": [
+        "rapido",
+        "cafe_da_manha",
+        "gaucho"
+      ],
+      "split_adaptation_md": "Use pão integral se preferir mais fibras; queijo é opcional.",
+      "instructions_md": "1. Corte os cacetinhos ao meio e doure na frigideira com um fio de manteiga ou azeite.\n2. Mexa os ovos em fogo baixo com sal e recheie os pães com queijo.",
+      "ingredients": [
+        {
+          "food_id": "taco_053",
+          "qty_grams_or_ml": 100,
+          "display_qty": 2,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": [
+            "taco_052"
+          ]
+        },
+        {
+          "food_id": "taco_489",
+          "qty_grams_or_ml": 150,
+          "display_qty": 3,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_461",
+          "qty_grams_or_ml": 60,
+          "display_qty": 60,
+          "display_unit": "g",
+          "role": "optional_topping",
+          "subs": []
+        },
+        {
+          "food_id": "taco_261",
+          "qty_grams_or_ml": 10,
+          "display_qty": 1,
+          "display_unit": "colher_cha",
+          "role": "flexible",
+          "subs": [
+            "taco_260"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rec_27",
+      "title": "Crepioca recheada com queijo e tomate",
+      "meal_types": [
+        "breakfast",
+        "snack",
+        "dinner"
+      ],
+      "base_portions": 1,
+      "prep_time_min": 10,
+      "effort_level": 1,
+      "is_batch_friendly": 0,
+      "tags": [
+        "rapido",
+        "sem_gluten",
+        "alta_proteina"
+      ],
+      "split_adaptation_md": "Sem glúten naturalmente.",
+      "instructions_md": "1. Misture o ovo com a goma de tapioca e uma pitada de sal.\n2. Despeje na frigideira antiaderente, vire e recheie com queijo, tomate e orégano.",
+      "ingredients": [
+        {
+          "food_id": "taco_489",
+          "qty_grams_or_ml": 50,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_124",
+          "qty_grams_or_ml": 30,
+          "display_qty": 2,
+          "display_unit": "colher_sopa",
+          "role": "essential",
+          "subs": [
+            "taco_146"
+          ]
+        },
+        {
+          "food_id": "taco_461",
+          "qty_grams_or_ml": 40,
+          "display_qty": 40,
+          "display_unit": "g",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_157",
+          "qty_grams_or_ml": 60,
+          "display_qty": 0.5,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "custom_oregano",
+          "qty_grams_or_ml": 1,
+          "display_qty": 0.5,
+          "display_unit": "colher_cha",
+          "role": "seasoning",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_28",
+      "title": "Mingau de aveia quente com banana",
+      "meal_types": [
+        "breakfast",
+        "snack"
+      ],
+      "base_portions": 2,
+      "prep_time_min": 10,
+      "effort_level": 1,
+      "is_batch_friendly": 0,
+      "tags": [
+        "inverno",
+        "rapido",
+        "fibras",
+        "economico"
+      ],
+      "split_adaptation_md": "Pode ser feito com água em vez de leite se houver restrição à lactose.",
+      "instructions_md": "1. Cozinhe a aveia em flocos com leite (ou água) e meia banana amassada mexendo por 5 min até engrossar.\n2. Sirva com o restante da banana fatiada por cima.",
+      "ingredients": [
+        {
+          "food_id": "taco_007",
+          "qty_grams_or_ml": 60,
+          "display_qty": 4,
+          "display_unit": "colher_sopa",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_458",
+          "qty_grams_or_ml": 400,
+          "display_qty": 2,
+          "display_unit": "xicara",
+          "role": "essential",
+          "subs": [
+            "custom_agua"
+          ]
+        },
+        {
+          "food_id": "taco_179",
+          "qty_grams_or_ml": 170,
+          "display_qty": 2,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": [
+            "taco_222"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rec_29",
+      "title": "Vitamina de mamão e banana com aveia",
+      "meal_types": [
+        "breakfast",
+        "snack"
+      ],
+      "base_portions": 2,
+      "prep_time_min": 5,
+      "effort_level": 1,
+      "is_batch_friendly": 0,
+      "tags": [
+        "rapido",
+        "sem_fogao",
+        "fibras"
+      ],
+      "split_adaptation_md": "Naturalmente doce pelas frutas, sem açúcar adicionado.",
+      "instructions_md": "1. Bata no liquidificador o leite bem gelado, mamão, banana e aveia por 1 minuto.",
+      "ingredients": [
+        {
+          "food_id": "taco_458",
+          "qty_grams_or_ml": 400,
+          "display_qty": 2,
+          "display_unit": "xicara",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_225",
+          "qty_grams_or_ml": 200,
+          "display_qty": 200,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_226"
+          ]
+        },
+        {
+          "food_id": "taco_179",
+          "qty_grams_or_ml": 85,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_007",
+          "qty_grams_or_ml": 30,
+          "display_qty": 2,
+          "display_unit": "colher_sopa",
+          "role": "flexible",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_30",
+      "title": "Iogurte natural com fruta da estação e aveia",
+      "meal_types": [
+        "breakfast",
+        "snack"
+      ],
+      "base_portions": 1,
+      "prep_time_min": 5,
+      "effort_level": 1,
+      "is_batch_friendly": 0,
+      "tags": [
+        "rapido",
+        "sem_fogao",
+        "sazonal"
+      ],
+      "split_adaptation_md": "Use bergamota, maçã, banana ou pêssego conforme a safra de POA.",
+      "instructions_md": "1. Pique a fruta da estação em uma tigela.\n2. Misture com iogurte natural, aveia e amendoim se desejar.",
+      "ingredients": [
+        {
+          "food_id": "taco_448",
+          "qty_grams_or_ml": 170,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": [
+            "taco_449"
+          ]
+        },
+        {
+          "food_id": "taco_179",
+          "qty_grams_or_ml": 85,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": [
+            "taco_222",
+            "taco_251",
+            "taco_225",
+            "taco_244"
+          ]
+        },
+        {
+          "food_id": "taco_007",
+          "qty_grams_or_ml": 20,
+          "display_qty": 2,
+          "display_unit": "colher_sopa",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_558",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "optional_topping",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_31",
+      "title": "Bolo de banana com aveia de frigideira/caneca",
+      "meal_types": [
+        "breakfast",
+        "snack"
+      ],
+      "base_portions": 2,
+      "prep_time_min": 12,
+      "effort_level": 1,
+      "is_batch_friendly": 0,
+      "tags": [
+        "rapido",
+        "sem_acucar",
+        "economico"
+      ],
+      "split_adaptation_md": "Ótimo para salvar bananas muito maduras antes de estragar!",
+      "instructions_md": "1. Amasse bem as bananas maduras, misture com os ovos e a aveia.\n2. Cozinhe em frigideira untada em fogo bem baixo com tampa por ~5 min cada lado.",
+      "ingredients": [
+        {
+          "food_id": "taco_179",
+          "qty_grams_or_ml": 170,
+          "display_qty": 2,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_489",
+          "qty_grams_or_ml": 100,
+          "display_qty": 2,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_007",
+          "qty_grams_or_ml": 60,
+          "display_qty": 4,
+          "display_unit": "colher_sopa",
+          "role": "essential",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_32",
+      "title": "Pão de queijo de frigideira rápido",
+      "meal_types": [
+        "breakfast",
+        "snack"
+      ],
+      "base_portions": 2,
+      "prep_time_min": 10,
+      "effort_level": 1,
+      "is_batch_friendly": 0,
+      "tags": [
+        "rapido",
+        "sem_gluten"
+      ],
+      "split_adaptation_md": "Feito com polvilho doce e ovo, sem necessidade de forno.",
+      "instructions_md": "1. Misture ovo, polvilho, queijo ralado/picado, leite e sal.\n2. Doure dos dois lados em frigideira pequena em fogo baixo.",
+      "ingredients": [
+        {
+          "food_id": "taco_146",
+          "qty_grams_or_ml": 60,
+          "display_qty": 4,
+          "display_unit": "colher_sopa",
+          "role": "essential",
+          "subs": [
+            "taco_124"
+          ]
+        },
+        {
+          "food_id": "taco_489",
+          "qty_grams_or_ml": 100,
+          "display_qty": 2,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_461",
+          "qty_grams_or_ml": 50,
+          "display_qty": 50,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_458",
+          "qty_grams_or_ml": 45,
+          "display_qty": 3,
+          "display_unit": "colher_sopa",
+          "role": "flexible",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_33",
+      "title": "Sanduíche natural de frango desfiado com cenoura",
+      "meal_types": [
+        "snack",
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 2,
+      "prep_time_min": 10,
+      "effort_level": 1,
+      "is_batch_friendly": 0,
+      "tags": [
+        "rapido",
+        "sem_fogao",
+        "leve"
+      ],
+      "split_adaptation_md": "Substitua iogurte/requeijão por azeite e limão se houver restrição à lactose.",
+      "instructions_md": "1. Misture o frango desfiado cozido com cenoura ralada, tomate picado, iogurte natural, sal e cheiro verde.\n2. Recheie as fatias de pão integral.",
+      "ingredients": [
+        {
+          "food_id": "taco_052",
+          "qty_grams_or_ml": 120,
+          "display_qty": 4,
+          "display_unit": "fatia",
+          "role": "essential",
+          "subs": [
+            "taco_053"
+          ]
+        },
+        {
+          "food_id": "taco_407",
+          "qty_grams_or_ml": 180,
+          "display_qty": 180,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_319"
+          ]
+        },
+        {
+          "food_id": "taco_110",
+          "qty_grams_or_ml": 80,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_448",
+          "qty_grams_or_ml": 60,
+          "display_qty": 4,
+          "display_unit": "colher_sopa",
+          "role": "flexible",
+          "subs": [
+            "taco_260"
+          ]
+        },
+        {
+          "food_id": "taco_157",
+          "qty_grams_or_ml": 80,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_34",
+      "title": "Salada de frutas da estação (Citrus & Tropicais)",
+      "meal_types": [
+        "breakfast",
+        "snack"
+      ],
+      "base_portions": 3,
+      "prep_time_min": 10,
+      "effort_level": 1,
+      "is_batch_friendly": 0,
+      "tags": [
+        "rapido",
+        "sem_fogao",
+        "vegano",
+        "sazonal"
+      ],
+      "split_adaptation_md": "O suco de laranja evita que a banana e a maçã escureçam na geladeira.",
+      "instructions_md": "1. Pique banana, maçã, mamão e gomos de bergamota.\n2. Regue com suco de laranja natural e leve à geladeira.",
+      "ingredients": [
+        {
+          "food_id": "taco_179",
+          "qty_grams_or_ml": 170,
+          "display_qty": 2,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_222",
+          "qty_grams_or_ml": 130,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": [
+            "taco_244"
+          ]
+        },
+        {
+          "food_id": "taco_225",
+          "qty_grams_or_ml": 200,
+          "display_qty": 200,
+          "display_unit": "g",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_251",
+          "qty_grams_or_ml": 135,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_209",
+          "qty_grams_or_ml": 150,
+          "display_qty": 0.75,
+          "display_unit": "xicara",
+          "role": "flexible",
+          "subs": []
+        }
+      ]
+    },
+    {
+      "id": "rec_35",
+      "title": "Frango xadrez caseiro com pimentão e amendoim",
+      "meal_types": [
+        "lunch",
+        "dinner"
+      ],
+      "base_portions": 3,
+      "prep_time_min": 25,
+      "effort_level": 2,
+      "is_batch_friendly": 1,
+      "tags": [
+        "rapido",
+        "alta_proteina",
+        "sem_lactose"
+      ],
+      "split_adaptation_md": "Deixe o amendoim separado se alguém tiver alergia!",
+      "instructions_md": "1. Salteie os cubos de frango no óleo quente até dourar.\n2. Adicione cebola, pimentão e cenoura em tiras, refogue rapidamente.\n3. Finalize com amendoim torrado e sirva com arroz branco.",
+      "ingredients": [
+        {
+          "food_id": "taco_407",
+          "qty_grams_or_ml": 400,
+          "display_qty": 400,
+          "display_unit": "g",
+          "role": "essential",
+          "subs": [
+            "taco_376"
+          ]
+        },
+        {
+          "food_id": "taco_144",
+          "qty_grams_or_ml": 100,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": [
+            "taco_145"
+          ]
+        },
+        {
+          "food_id": "taco_107",
+          "qty_grams_or_ml": 110,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "essential",
+          "subs": []
+        },
+        {
+          "food_id": "taco_110",
+          "qty_grams_or_ml": 100,
+          "display_qty": 1,
+          "display_unit": "un",
+          "role": "flexible",
+          "subs": []
+        },
+        {
+          "food_id": "taco_558",
+          "qty_grams_or_ml": 40,
+          "display_qty": 3,
+          "display_unit": "colher_sopa",
+          "role": "optional_topping",
+          "subs": []
+        },
+        {
+          "food_id": "taco_004",
+          "qty_grams_or_ml": 200,
+          "display_qty": 1,
+          "display_unit": "xicara",
+          "role": "flexible",
+          "subs": [
+            "taco_002"
+          ]
+        },
+        {
+          "food_id": "taco_272",
+          "qty_grams_or_ml": 15,
+          "display_qty": 1,
+          "display_unit": "colher_sopa",
+          "role": "seasoning",
+          "subs": [
+            "taco_260"
+          ]
+        }
+      ]
+    }
+  ]
+}

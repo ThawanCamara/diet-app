@@ -1,0 +1,29 @@
+{
+  "region": "Porto Alegre / Rio Grande do Sul",
+  "notes": "Meses 1..12: high = safra forte (melhor preço/qualidade), medium = oferta regular, low = entressafra",
+  "items": [
+    { "food_id": "taco_251", "name": "Bergamota / Tangerina", "high": [5,6,7,8,9], "medium": [4,10], "low": [1,2,3,11,12] },
+    { "food_id": "taco_208", "name": "Laranja", "high": [6,7,8,9,10], "medium": [5,11], "low": [1,2,3,4,12] },
+    { "food_id": "taco_220", "name": "Limão Tahiti", "high": [1,2,3,4,5,6], "medium": [7,8,11,12], "low": [9,10] },
+    { "food_id": "taco_222", "name": "Maçã Fuji", "high": [3,4,5,6,7,8], "medium": [2,9,10], "low": [1,11,12] },
+    { "food_id": "taco_244", "name": "Pêssego", "high": [11,12,1], "medium": [10,2], "low": [3,4,5,6,7,8,9] },
+    { "food_id": "taco_179", "name": "Banana Nanica", "high": [3,4,5,6,7,8,9,10], "medium": [1,2,11,12], "low": [] },
+    { "food_id": "taco_225", "name": "Mamão Formosa", "high": [4,5,6,9,10,11], "medium": [1,2,3,7,8,12], "low": [] },
+    { "food_id": "taco_157", "name": "Tomate", "high": [11,12,1,2,3], "medium": [4,9,10], "low": [5,6,7,8] },
+    { "food_id": "taco_071", "name": "Abobrinha Italiana", "high": [10,11,12,1,2,3], "medium": [4,9], "low": [5,6,7,8] },
+    { "food_id": "taco_101", "name": "Brócolis", "high": [5,6,7,8,9,10], "medium": [4,11], "low": [1,2,3,12] },
+    { "food_id": "taco_115", "name": "Couve Manteiga", "high": [5,6,7,8,9,10], "medium": [3,4,11], "low": [1,2,12] },
+    { "food_id": "taco_117", "name": "Couve-flor", "high": [6,7,8,9], "medium": [5,10], "low": [1,2,3,4,11,12] },
+    { "food_id": "taco_119", "name": "Espinafre", "high": [5,6,7,8,9], "medium": [4,10], "low": [1,2,3,11,12] },
+    { "food_id": "taco_149", "name": "Repolho", "high": [5,6,7,8,9,10], "medium": [3,4,11], "low": [1,2,12] },
+    { "food_id": "taco_110", "name": "Cenoura", "high": [6,7,8,9,10,11], "medium": [1,2,3,4,5,12], "low": [] },
+    { "food_id": "taco_098", "name": "Beterraba", "high": [6,7,8,9,10], "medium": [4,5,11,12], "low": [1,2,3] },
+    { "food_id": "taco_065", "name": "Abóbora Cabotiá", "high": [3,4,5,6,7,8], "medium": [2,9,10], "low": [1,11,12] },
+    { "food_id": "taco_089", "name": "Batata Doce", "high": [3,4,5,6,7,8], "medium": [1,2,9,10,11,12], "low": [] },
+    { "food_id": "taco_130", "name": "Aipim / Mandioca", "high": [4,5,6,7,8,9], "medium": [1,2,3,10,11,12], "low": [] },
+    { "food_id": "taco_092", "name": "Batata Inglesa", "high": [1,2,7,8,9,12], "medium": [3,4,5,6,10,11], "low": [] },
+    { "food_id": "taco_107", "name": "Cebola", "high": [11,12,1,2,3], "medium": [4,5,6,7,8,9,10], "low": [] },
+    { "food_id": "taco_144", "name": "Pimentão Verde", "high": [11,12,1,2,3,4], "medium": [5,9,10], "low": [6,7,8] },
+    { "food_id": "taco_113", "name": "Chuchu", "high": [2,3,4,5,6], "medium": [1,7,8,9,10,11,12], "low": [] }
+  ]
+}

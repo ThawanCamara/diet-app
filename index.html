@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DespensaLocal — Assistente Doméstico de Alimentação</title>
+  <meta name="theme-color" content="#2d6a4f" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./assets/icons/icon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./assets/css/tokens.css" />
+  <link rel="stylesheet" href="./assets/css/layout.css" />
+  <link rel="stylesheet" href="./assets/css/components.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <div style="padding: 2rem; text-align: center; color: var(--text-muted);">
+      Carregando DespensaLocal (SQLite WASM + TACO Offline)...
+    </div>
+  </div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-container"></div>
+
+  <script src="./assets/vendor/sql-wasm.js"></script>
+  <script src="./assets/vendor/qrcode.min.js"></script>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

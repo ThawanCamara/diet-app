@@ -1,0 +1,17 @@
+{
+  "name": "DespensaLocal — Assistente Alimentar",
+  "short_name": "DespensaLocal",
+  "description": "Motor doméstico local-first de alimentação, estoque, planejamento semanal e compras para Porto Alegre.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f5f0",
+  "theme_color": "#2d6a4f",
+  "icons": [
+    {
+      "src": "./assets/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
